@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "zivis": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@zivis/cli", "mcp", "serve"]
+    }
+  }
+}
